@@ -1,2 +1,3 @@
 | Date | Accomplished | Time |
 |----|----|----|
+| | | |
