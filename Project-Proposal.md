@@ -26,7 +26,7 @@ The game will run on a Windows 10 operating system with 1440x900 display. The ga
 
 ## Game Sketch
 
-![Game Sketch]("game/gameSketch.PNG")
+![Game Sketch](game/gameSketch.PNG)
 
 ## Features
 
