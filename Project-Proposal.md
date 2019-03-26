@@ -24,6 +24,9 @@ There will be three levels and a final boss for a total of four levels.
 
 The game will run on a Windows 10 operating system with 1440x900 display. The game will have a GUI interface built using C#
 
+## Game Sketch
+
+![](gameSketch.PNG)
 
 ## Features
 
