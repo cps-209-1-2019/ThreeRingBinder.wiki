@@ -1,0 +1,88 @@
+# Project Design
+## Story
+At Bill John’s University, a legend has passed the ears of every student, 
+professor, and staff member who has set foot on the campus. The legend tells of a 
+binder that gives its owner the ability to perfectly recall any knowledge put into it. 
+Recently, a student has discovered what may be the first piece of the binder. After all, 
+when you went from being a C student to an A student after picking up a clip ring you 
+needed for some Heritage of Peoples notecards, you realized that the legend may be true 
+after all. Using a clue derived from the ring, you begin your search for the other 
+two rings and the binder itself. But you must hurry and be careful because the 
+Gamma Psi Zeta Bullfrogs have heard of your discovery and they want it for themselves. 
+Be on the lookout for their trademark aqua-orange scarf.
+
+## Gameplay
+In Legend of the Three Ring Binder, a time-based adventure game, you with the help of 
+your best friend Jacobins will search three buildings to find an item, a location, and 
+a word to reveal a piece of the binder. You’re against the clock. Buildings close, and 
+Psi Zeta members are looking for the piece as well. Good luck, and remember, your best 
+friend Jacobins is always available to give you a hint. Well, maybe.
+
+## Player Controls
+A user moves the player in each direction by pressing the respective arrow key: up, down, right, or left.
+To throw a paper airplane, the user presses the 'C' button. To pick up an object, the user 
+presses the 'X' button. Finally, to interact with an object (eg. check for a binder), the user presses
+the 'Z' button.
+
+## Scoring
+The basic algorithm for a player's score is as follows:
+
+(Psi Zetas shamed * 200) + (remaining time * 15)
+
+The starting time allowed depends on the difficulty level.
+
+## Difficulty Levels
+The difficulty levels for this game are as follows:
+### Easy: 
+600 second time limit.
+
+1 paper airplane hit shames Psi Zeta members.
+### Medium:
+500 second time limit.
+
+2 paper airplane hits necessary to shame Psi Zeta members.
+### Hard:
+350 second time limit.
+
+3 paper airplane hits necessary to shame Psi Zeta members.
+
+## Cheat Mode
+The cheat mode modifies the game in three ways:
+* The player is now Dr. Schaub.
+* The player cannot be defeated by Psi Zeta members.
+* The answers to the riddles are revealed underneath the riddle.
+
+## Artificial Intelligence
+The AI in this game consists of the Psi Zeta Chi Bullfrogs.
+Each Psi Zeta member patrols a redetermined path. However, when the player comes within
+75 pixels of a member, the Bullfrog abandons its patrol path and chases the player. Psi Zeta 
+members have a slightly slower speed than that of the player. When within 30 pixels of the player,
+a Bullfrog attacks the player by whipping a scarf. After three seconds, if the player is still within
+30 pixels, the Bullfrog attacks again.
+
+## Health 
+The player starts the game with four lives, depicted on the screen as hearts. Every time the player
+is attacked by a Psi Zeta member, the player loses a life.
+
+## End of Game
+The player loses the game either by losing all of his lives or running out of time.
+
+The player wins the game by collecting the full three-ring binder.
+
+At the end of the game, a window will be displayed telling whether or not the player won the
+game and the points earned. The window will also have a button to allow the user to restart the
+game.
+
+## Technical Specifications
+This game will be able to be played on a Windows machine.
+
+## Artwork
+Psi Zetas
+
+Non-player characters
+
+Main players
+
+Schaub's coat
+
+Objects
