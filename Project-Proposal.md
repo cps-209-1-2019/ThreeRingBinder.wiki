@@ -47,9 +47,8 @@ The game will run on a Windows 10 operating system with 1440x900 display. The ga
 -	Help screen
 -	Game Save/Load 
 -	Real-time
--	Combat capabilities
 
 #### 100% and Beyond
 -	Multiple Levels
-
+-	Combat capabilities
 -	Easter eggs 
