@@ -3,5 +3,7 @@
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
 |3/25/2019|Set up team organization and Wiki. Made game sketch|1|
-|3/26/2019|Finalized game proposal. Finished GitHub setup.|1|
+|3/26/2019|Finalized initial game proposal. Finished GitHub setup.|1|
+|3/27/2019|First design meeting. Assigned Serialization role|1|
+|3/28/2019|Developed initial class designs.|1|
 
