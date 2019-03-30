@@ -13,7 +13,7 @@ The player must collect the three binder rings to win the game.
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/binderRingSilver.png)
 
 
-To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him.
+To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him. The airplane will move at 5 pixels per second.
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/paperAirplane.png)
 
 ## Story
