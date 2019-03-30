@@ -92,17 +92,6 @@ game.
 ## Technical Specifications
 This game will be able to be played on a Windows machine.
 
-## Artwork
-Psi Zetas
-
-Non-player characters
-
-Main players
-
-Schaub's coat
-
-Objects
-
 ## Title Screen
 When the game is started, this window will appear. The user can choose the difficulty level with a slider.
 A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, a button to acces the list of high scores, and a button to turn on cheat mode (default off).
