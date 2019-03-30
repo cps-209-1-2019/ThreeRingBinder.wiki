@@ -17,23 +17,16 @@ To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him. Th
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/paperAirplane.png)
 
 ## Story
-At Bill John’s University, a legend has passed the ears of every student, 
-professor, and staff member who has set foot on the campus. The legend tells of a 
-binder that gives its owner the ability to perfectly recall any knowledge put into it. 
-Recently, a student has discovered what may be the first piece of the binder. After all, 
-when you went from being a C student to an A student after picking up a clip ring you 
-needed for some Heritage of Peoples notecards, you realized that the legend may be true 
-after all. Using a clue derived from the ring, you begin your search for the other 
-two rings and the binder itself. But you must hurry and be careful because the 
-Gamma Psi Zeta Bullfrogs have heard of your discovery and they want it for themselves. 
-Be on the lookout for their trademark aqua-orange scarf.
+At Bill John’s University, a legend has passed the ears of every student, professor, and staff member who has set foot on the campus. The legend tells of a binder that gives its owner the ability to perfectly recall any knowledge put into it. Recently, a student has discovered what may be the first piece of the binder. After all, when you went from being a C student to an A student after picking up a clip ring you needed for some Heritage of Peoples notecards, you realized that the legend may be true after all. Using a clue derived from the ring, you begin your search for the other two rings and the binder itself. But you must hurry and be careful, because the Gamma Psi Zeta Bullfrogs have heard word of your discovery and they want it for themselves. Be on the lookout for their trademark aqua-orange scarf.
+
+In Legend of the Three Ring Binder, a time-based adventure game, you will search three buildings to find an item and a location reveal a piece of the binder. You have been given a riddle that cryptically explains where you can find the piece. But you’re against the clock. You still need time to study, and Psi Zeta members are looking for the piece as well.
 
 ## Gameplay
-In Legend of the Three Ring Binder, a time-based adventure game, you with the help of 
-your best friend Jacobins will search three buildings to find an item, a location, and 
-a word to reveal a piece of the binder. You’re against the clock. Buildings close, and 
-Psi Zeta members are looking for the piece as well. Good luck, and remember, your best 
-friend Jacobins is always available to give you a hint. Well, maybe.
+Gameplay begins with pressing “New Game,” selecting a difficulty, and entering a name. The world is presented in top-down view. Players can move the character up, down, left, and right. When the character "moves," the sprite stays in the center of the screen and the environment moves behind the character sprite. Certain objects can be picked and added to the inventory. The player has a riddle that hints to the location of an item to collect and a place to use that item. When the correct item is used in the correct place, the piece is revealed.
+
+Psi Zeta members roam the buildings and will try to stop you. To do this, they will whip their scarves at you, causing you to lose your composure. Lose it all, and you will be shamed and have to restart the level. You can defend yourself using your paper airplane throwing skills. You have developed special "inked" paper airplanes that you can throw at Psi Zeta members to instead shame them. They do not want to get ink on their fabulous clothing.
+
+Difficulty is divided into Easy, Medium, and Hard. The difficulty increases by increasing the number of inked paper airplanes you must hit a Psi Zeta member with to shame them and decreasing the time to finish the level.
 
 ## Player Controls
 
