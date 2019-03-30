@@ -4,3 +4,4 @@
 | 3-27-19| Planned basic design | 60 |
 | 3-27-19| Worked on design specification document | 50 |
 | 3-28-19| Worked on design specification document | 70 |
+| 3-29-19| Added classes and methods to VS project | 75 |
