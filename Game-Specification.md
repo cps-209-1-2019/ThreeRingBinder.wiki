@@ -36,9 +36,14 @@ Psi Zeta members are looking for the piece as well. Good luck, and remember, you
 friend Jacobins is always available to give you a hint. Well, maybe.
 
 ## Player Controls
-| Keys | Arrow Keys | C | X | Z | Escape |
-| --- | --- | --- | --- | --- | --- |
-| Actions | Move Marcus | Throw airplane | Pick up object | Interact with object | Pause game |
+
+| Keys | Actions |
+|---|---|
+| Arrow Keys | Move Marcus |
+| C | Throw Airplane |
+| X | Pick up object |
+| Z | Interact with object |
+| Escape | Pause Game
 
 ## Scoring
 The basic algorithm for a player's score is as follows:
