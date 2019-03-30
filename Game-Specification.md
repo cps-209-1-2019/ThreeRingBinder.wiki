@@ -106,12 +106,20 @@ Objects
 
 ## Title Screen
 When the game is started, this window will appear. The user can choose the difficulty level with a slider.
-A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, and a button to turn on cheat mode (default off).
+A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, a button to acces the list of high scores, and a button to turn on cheat mode (default off).
 
-## Game Window
+## Game Screen
 This window is where the actual gameplay is hosted.
 
-## Pause Window
+## Pause Screen
 This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," and "Help."
 A label with the current riddle will also be displayed.
 
+## Help Screen
+This window is displayed when the user clicks the "Help" button in the Pause screen. This screen gives basic information on the game controls.
+
+## High Score List Screen
+This screen will utilize the HighScore class to display the current high scores and the player names.
+
+## New High Score Screen
+This screen will be displayed at the end of the game if a new high score is achieved. It will provide a link to the high score list and an entry box to save the new score with the user's name.
