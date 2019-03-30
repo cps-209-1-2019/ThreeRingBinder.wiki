@@ -21,8 +21,8 @@ friend Jacobins is always available to give you a hint. Well, maybe.
 ## Player Controls
 A user moves the player in each direction by pressing the respective arrow key: up, down, right, or left.
 To throw a paper airplane, the user presses the 'C' button. To pick up an object, the user 
-presses the 'X' button. Finally, to interact with an object (eg. check for a binder), the user presses
-the 'Z' button.
+presses the 'X' button. Also, interact with an object (eg. check for a binder), the user presses
+the 'Z' button. The escape key pauses the game and opens a pause window.
 
 ## Scoring
 The basic algorithm for a player's score is as follows:
