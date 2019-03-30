@@ -5,10 +5,12 @@ The user controls the player named Marcus.
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/Marcus.png)
 
 The Psi Zeta Bullfrog members will be controlled by artificial intelligence. They attack Marcus when he approaches them.
+
+
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/PsiZeta.png)
 
 The player must collect the three binder rings to win the game.
-![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites
+![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/binderRingSilver.png)
 To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him.
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/paperAirplane.png)binderRingSilver.png)
 
