@@ -3,3 +3,4 @@
 |3/26/19|Planning Game Specifications|45 mins|
 |3/27/19|Division of Labor|45 mins|
 |3/28/19|Planning Game Specifications|45 mins|
+|3/30/19|Environment Design|2:30-|
