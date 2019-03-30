@@ -42,7 +42,7 @@ The game will run on a Windows 10 operating system with 1440x900 display. The ga
 -	About Screen
 -	Scoring
 -	Difficulty Levels
--	Sound Effect
+-	Sound Effects
 -	Cheat Mode
 -	Help screen
 -	Game Save/Load 
@@ -51,4 +51,5 @@ The game will run on a Windows 10 operating system with 1440x900 display. The ga
 #### 100% and Beyond
 -	Multiple Levels
 -	Combat capabilities
+-       AI Enemies (Psi Zeta members)
 -	Easter eggs 
