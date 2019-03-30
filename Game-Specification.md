@@ -86,3 +86,7 @@ Main players
 Schaub's coat
 
 Objects
+
+## Title Screen
+When the game is started, this screen will appear. The user can choose the difficulty level with a slider.
+A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, and a button to turn on cheat mode (default off).
