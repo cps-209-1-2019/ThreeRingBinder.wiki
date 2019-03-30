@@ -1,1 +1,3 @@
-links to the high score class in the source code repository. It should also display a neat pencil sketch of two screens: one that appears at the end of the game when the user has achieved a high score, prompting for the player name; and the High Score screen that shows the list of player high scores.
+To do: Display a pencil sketch for the two high score windows.
+
+[High Score Class](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/HighScore.cs)
