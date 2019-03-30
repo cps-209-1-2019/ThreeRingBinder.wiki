@@ -17,6 +17,8 @@ Due 4/15/19
 | --- | --- | --- | --- |
 | Character Actions | Required | Zach Tapp | Not Started |
 | AI Actions | Required | Zach Tapp | Not Started |
+| Animations | Required | Zach Day | Not Started |
+| Cheat Mode | Required | Melchisedek | Not Started |
 | Collision Management | Required | Zach Tapp | Not Started |
 | Object Usage | Required | Melchisedek | Not Started |
 | Binder Implementation | Required | Melchisedek | Not Started |
