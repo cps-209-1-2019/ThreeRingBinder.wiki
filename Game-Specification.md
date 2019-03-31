@@ -96,7 +96,7 @@ A start button will be displayed near the center of the window. Other buttons wi
 
 ## Game Screen
 This window is where the actual gameplay is hosted.
-It contains a Composure(Health) display on the top right corner.
+The player will be the center of the screen for the 80 level.
 
 ## Pause Screen
 This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," and "Help."
