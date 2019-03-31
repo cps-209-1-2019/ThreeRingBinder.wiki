@@ -7,3 +7,5 @@
 |3/27/2019|First design meeting. Assigned Serialization role|1|
 |3/28/2019|Developed initial class designs.|1|
 |3/29/2019|Created some early game sprites. Started serialization|3.5|
+|3/30/2019|Created more game sprites and worked on serialization|4|
+\
