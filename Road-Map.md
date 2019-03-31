@@ -3,7 +3,7 @@ Due 4/8/19
 
 | Feature | Type | Developer | Status |
 | --- | --- | --- | --- |
-| Basic Game Map | Required | Melchisedek | Not Started |
+| Basic Game Map | Required | Melchisedek | In Progress |
 | Basic Object Movements | Required | Zach Tapp | Not Started |
 | Artwork | Required | Zach Day | In Progress |
 | Basic Save/Load | Required | Zach Day | Not Started |
@@ -22,7 +22,7 @@ Due 4/15/19
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
 | Collision Management | Required | Zach Tapp | Not Started |
-| Binder Implementation | Required | Melchisedek | Not Started |
+| Binder Implementation | Required | Melchisedek | In Progress |
 | Object Serialization | Required | Zach Day | Not Started |
 | About Screen | Required | Colten | Not Started |
 | Help Screen | Required | Colten | Not Started |
