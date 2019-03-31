@@ -4,4 +4,4 @@
 |3/27/19|Division of Labor|45 mins|
 |3/28/19|Planning Game Specifications|45 mins|
 |3/30/19|Environment Design|2:30-5:42|
-|3/30/19|TBD| 8:45-
+|3/30/19|Drew Map, Updated classes| 8:45-2: 32|
