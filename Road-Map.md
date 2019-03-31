@@ -35,7 +35,7 @@ Due 4/22/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
-| Full Level Progression | Required | Melcisedek | Not Started |
+| Full Level Progression | Required | Melchisedek | Not Started |
 | Full Save/Load | Optional | Colten | Not Started |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
