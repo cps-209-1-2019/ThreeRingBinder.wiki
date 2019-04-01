@@ -23,7 +23,7 @@ Due 4/15/19
 | Cheat Mode | Required | Melchisedek | Not Started |
 | Collision Management | Required | Zach Tapp | Not Started |
 | Binder Implementation | Required | Melchisedek | In Progress |
-| Object Serialization | Required | Zach Day | Not Started |
+| Object Serialization | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Not Started |
 | Help Screen | Required | Colten | Not Started |
 | New High Score Screen | Required | Colten | In Progress |
