@@ -5,3 +5,4 @@
 |3/28/19|Planning Game Specifications|45 mins|
 |3/30/19|Environment Design|2:30-5:42|
 |3/30/19 -3/31/19|Drew Map, Updated classes| 8:45-2: 32|
+|4/1/19| Worked on Model | 2:00-3:37|
