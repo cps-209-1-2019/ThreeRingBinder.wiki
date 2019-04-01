@@ -6,7 +6,7 @@ Due 4/8/19
 | Basic Game Map | Required | Melchisedek | In Progress |
 | Basic Object Movements | Required | Zach Tapp | Not Started |
 | Artwork | Required | Zach Day | In Progress |
-| Basic Save/Load | Required | Zach Day | Not Started |
+| Basic Save/Load | Required | Zach Day | In Progress |
 | Title Screen | Required | Colten | In Progress |
 | High Score | Required | Colten | Not Started |
 
