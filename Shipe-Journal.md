@@ -5,4 +5,5 @@
 | 3-27-19| Worked on design specification document | 50 |
 | 3-28-19| Worked on design specification document | 70 |
 | 3-29-19| Added classes and methods to VS project | 75 |
-| 3-30-19| Workid on game design | 180 |
+| 3-30-19| Worked on game design | 180 |
+| 4-1-19| Worked on title and help screens | 110 |
