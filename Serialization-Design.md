@@ -1,4 +1,4 @@
-A game file can be described as follows. Each object is separated by a new line. The properties of an object are separated by commas. The first word in an object line is the object's type.  The first six lines after BEGIN describe properties of a level. 
+A game file can be described as follows. The first line is always "BEGIN". The last line is always "END". Each object is separated by a new line. The first word in an object line is the object's type. The properties of an object are separated by ','. In a dictionary property, the key and value are separated by a ':' and Key-Value pairs are separated by ';'. The first seven (7) lines after BEGIN describe properties of the Game object where Loading and Saving takes place. 
 
 [Unit Tests](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/SerialzationUnitTests.cs)
 
@@ -6,7 +6,7 @@ A game file can be described as follows. Each object is separated by a new line.
 
 [Serialization Interface](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/ISerialization.cs)
 
-## Environment Seralization
+## Load Unit Test File
 BEGIN
 
 200
