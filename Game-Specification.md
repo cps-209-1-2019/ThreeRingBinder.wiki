@@ -96,7 +96,8 @@ A start button will be displayed near the center of the window. Other buttons wi
 
 ## Game Screen
 This window is where the actual gameplay is hosted.
-The player will be the center of the screen for the 80 level.
+The player will be the center of the screen. Time tracker will be at the top left. A health tracker will be at the 
+top right of the screen. The players inventory items will be displayed at the bottom left of the screen.
 
 ## Pause Screen
 This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," and "Help."
