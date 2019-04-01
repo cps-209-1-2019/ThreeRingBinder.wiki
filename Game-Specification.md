@@ -95,9 +95,7 @@ When the game is started, this window will appear. The user can choose the diffi
 A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, a button to acces the list of high scores, and a button to turn on cheat mode (default off).
 
 ## Game Screen
-This window is where the actual gameplay is hosted.
-The player will be the center of the screen. Time tracker will be at the top left. A health tracker will be at the 
-top right of the screen. The players inventory items will be displayed at the bottom left of the screen.
+This window is where the actual gameplay is hosted. The player will be the center of the screen. Time tracker will be at the top left. A score tracker will be displayed at the top center of the screen. A health tracker will be at the top right of the screen. The players inventory items will be displayed at the bottom left of the screen.
 
 ## Pause Screen
 This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," and "Help."
