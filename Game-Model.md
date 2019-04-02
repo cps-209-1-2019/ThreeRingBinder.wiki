@@ -28,6 +28,14 @@ Properties:
  * Position - Takes two arguments an x and y coordinate respectively
  * Orientation - Provides the direction of the wall, 1 = Horizontal, 2 = Vertical 
 
+Methods:
+ * Build - Creates the Number of Blocks in the wall
+
+## Block
+Inherits the wall class and allows the wall to detect that player is near.
+
+Methods:
+ * Detect() - Detects whether the player is close or not
 
 ## Items
 This is the parent class for all the items in the game.   
@@ -35,6 +43,7 @@ Instance Properties:
  * Name - A string identifier for the Item object
  * Image - A string image name for the Items object
  * Found - A Boolean that is set to true once the player has added the item to his inventory
+
 Methods:
  * Show() - Returns the Image string for the GUI to display
 
