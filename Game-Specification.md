@@ -18,11 +18,11 @@ To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him. Th
 
 ## Sounds
 The sound of the paper airplane hitting   
-[airplane](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/Sounds/paperHit.wav)   
+[airplane](https://github.com/cps-209-1-2019/ThreeRingBinder/Sounds)   
 The sound of the scarf hitting   
-[scarf](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/Sounds/whip.flac)   
+[scarf](https://github.com/cps-209-1-2019/ThreeRingBinder/Sounds)   
 The general game play background music   
-[background](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/Sounds/GamePlay.mp3)   
+[background](https://github.com/cps-209-1-2019/ThreeRingBinder/Sounds)   
 ## Story
 At Bill John’s University, a legend has passed the ears of every student, professor, and staff member who has set foot on the campus. The legend tells of a binder that gives its owner the ability to perfectly recall any knowledge put into it. Recently, a student has discovered what may be the first piece of the binder. After all, when you went from being a C student to an A student after picking up a clip ring you needed for some Heritage of Peoples notecards, you realized that the legend may be true after all. Using a clue derived from the ring, you begin your search for the other two rings and the binder itself. But you must hurry and be careful, because the Gamma Psi Zeta Bullfrogs have heard word of your discovery and they want it for themselves. Be on the lookout for their trademark aqua-orange scarf.
 
