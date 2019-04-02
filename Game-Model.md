@@ -14,7 +14,7 @@ Variables:
 
 ## MovableCharacter
 An abstract class for any character that moves
-Variables:      
+Variables:                     
  * Health: the amount of damage the character can take
  * Damage: how much health an attack will take out
  * Speed: how fast the character moves
