@@ -1,7 +1,7 @@
 ![Game Model](https://github.com/cps-209-1-2019/game/blob/master/GameUML.PNG)
 
 ## WorldObject
-The abstact class for anything and everything in the world.
+The abstact class for anything and everything in the world.            
 Variables:
  * Position: the position of something on the map
  * PictureName: the name for the picture that the object is
