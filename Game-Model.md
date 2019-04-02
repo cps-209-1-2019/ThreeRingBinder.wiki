@@ -1,5 +1,21 @@
 ![Game Model](https://github.com/cps-209-1-2019/game/blob/master/GameUML.PNG)
 
+## Game
+The Game class keeps track of everything needed for the game.
+
+Properties:
+ * CurrScore - Keeps track of the current score as player plays
+ * HighScore - Keeps track of the High Score so far
+ * Composure - Keeps track of the health of the Player
+ * Time - Keeps track of the amount of time remaining
+ * NumItems - Keeps track of the number of items in players inventory
+ * StartPoint - Keeps track of where the player starts and will be used to calculate where everything is positioned on the map
+ * IsCheatOn - Determines whether or not the cheat mode should be on
+ * Difficulty - Holds difficulty level
+
+Methods:
+ * Load - Loads all data from a file to the properties.
+ * Save - Saves all data from the properties into a file 
 ## WorldObject
 The abstact class for everything in the world.            
 Variables:
