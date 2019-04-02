@@ -13,8 +13,8 @@ Variables:
 ## DecoyItem
 
 ## MovableCharacter
-An abstract class for any character that moves
-Variables:                     
+An abstract class for any character that moves        
+Variables:
  * Health: the amount of damage the character can take
  * Damage: how much health an attack will take out
  * Speed: how fast the character moves
@@ -24,7 +24,7 @@ Methods:
  * Attack: will apply the damage to health and go through the animation
 
 ## AI
-Inherits from the MovableCharacter class and will have the AI logic
+Inherits from the MovableCharacter class and will have the AI logic        
 Methods:      
  * Patrol: The logic for when the AI is not around the Player
  * Chase: The logic for when the AI is around the Player
@@ -33,7 +33,7 @@ Methods:
  * Deserialize: Takes a string and turns it into an object of type T
 
 ## Player
-The class for the player charcter
+The class for the player character        
 Variables:       
  * Name: The player's name
  * Inventory: A list of the items in his inventory
@@ -45,7 +45,7 @@ Methods:
  * Deserialize: Takes a string and turns it into an object of type T
 
 ## ISerialize<T>
-Used for loading and saving the state of objects in text documents
+Used for loading and saving the state of objects in text documents          
 Methods:       
  * Serialize: Turns an object into a string
  * Deserialize: Takes a string and turns it into an object of type T
