@@ -20,7 +20,9 @@ Inherits from the MovableCharacter class and will have the AI logic
 Methods:
  * Patrol: The logic for when the AI is not around the Player
  * Chase: The logic for when the AI is around the Player
- * Move: Will decide whether the AI is chasing or patroling
+ * Move: Will decide whether the AI is chasing or patrolling
+ * Serialize: Turns an object into a string
+ * Deserialize: Takes a string and turns it into an object of type T
 
 ## Player
 The class for the player charcter
@@ -31,9 +33,17 @@ Variables:
 Methods:
  * Enteract: Will decide whether the character picks up an item or uses one based on his position on the map
  * Move: The logic for the direction and speed of the character
+ * Serialize: Turns an object into a string
+ * Deserialize: Takes a string and turns it into an object of type T
 
 ## WorldObject
 The abstact class for anything and everything in the world.
 Variables:
  * Position: the position of something on the map
  * PictureName: the name for the picture that the object is
+
+## ISerialize<T>
+Used for loading and saving the state of objects in text documents
+Methods:
+ * Serialize: Turns an object into a string
+ * Deserialize: Takes a string and turns it into an object of type T
