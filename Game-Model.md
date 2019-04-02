@@ -1,4 +1,9 @@
 ![Game Model](https://github.com/cps-209-1-2019/game/blob/master/uml.png)
+
+## Items
+
+## Inventory
+
 ## MovableCharacter
 An abstract class for any character that moves
 Variables:
@@ -32,5 +37,3 @@ The abstact class for anything and everything in the world.
 Variables:
  * Position: the position of something on the map
  * PictureName: the name for the picture that the object is
-
-## 
