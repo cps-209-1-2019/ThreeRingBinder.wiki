@@ -1,4 +1,4 @@
-![Game Model](https://github.com/cps-209-1-2019/game/blob/master/GameUML.png)
+![Game Model](https://github.com/cps-209-1-2019/game/blob/master/GameUML.PNG)
 
 ## Items
 
