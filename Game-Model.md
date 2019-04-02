@@ -1,5 +1,11 @@
 ![Game Model](https://github.com/cps-209-1-2019/game/blob/master/GameUML.PNG)
 
+## WorldObject
+The abstact class for anything and everything in the world.
+Variables:
+ * Position: the position of something on the map
+ * PictureName: the name for the picture that the object is
+
 ## Items
 
 ## InventoryItem
@@ -37,12 +43,6 @@ Methods:
  * Move: The logic for the direction and speed of the character
  * Serialize: Turns an object into a string
  * Deserialize: Takes a string and turns it into an object of type T
-
-## WorldObject
-The abstact class for anything and everything in the world.
-Variables:
- * Position: the position of something on the map
- * PictureName: the name for the picture that the object is
 
 ## ISerialize<T>
 Used for loading and saving the state of objects in text documents
