@@ -2,7 +2,9 @@
 
 ## Items
 
-## Inventory
+## InventoryItem
+
+## DecoyItem
 
 ## MovableCharacter
 An abstract class for any character that moves
