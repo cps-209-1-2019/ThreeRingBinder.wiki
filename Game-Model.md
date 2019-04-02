@@ -1,4 +1,4 @@
-Depict UML diagram.
+![Game Model](https://github.com/cps-209-1-2019/game/blob/master/uml.png)
 ## MovableCharacter
 An abstract class for any character that moves
 Variables:
