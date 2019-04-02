@@ -7,7 +7,11 @@ Variables:
  * PictureName: the name for the picture that the object is
 
 ## Items
-
+This is the parent class for all the items in the game.   
+Instance Properties:
+ * Name - A string identifier for the object 
+ * Image
+ * Found
 ## InventoryItem
 
 ## DecoyItem
