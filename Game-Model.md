@@ -6,6 +6,29 @@ Variables:
  * Position: the position of something on the map
  * PictureName: the name for the picture that the object is
 
+## Building
+This is the class for building where the player will be moving in. For each level that player accomplishes, he is placed in a new Building.
+
+Properties:
+ * Width - the Width of the Building; it increases as the levels progress
+ * Length - the Length of the Building; it also increases as the level progress  
+They define the Boundaries of the Building.
+ * Collection - A dictionary of the all the items available in the building. The name of the item is the key and the Item object itself is the value.
+
+Methods:
+ * AddItem(Items item) - Adds the Item object in its params to the Collection
+ * RmvItem(Items item) - Removes an item object from the Collection of items in the Building
+ * Move(int[] Pos) - Moves the map with respect to the player position
+
+## Walls
+This class defines a boundaries within the Building. It is the parent class of the Block class.
+
+Properties:
+ * Length - The number of blocks the wall has
+ * Position - Takes two arguments an x and y coordinate respectively
+ * Orientation - Provides the direction of the wall, 1 = Horizontal, 2 = Vertical 
+
+
 ## Items
 This is the parent class for all the items in the game.   
 Instance Properties:
