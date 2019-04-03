@@ -1,3 +1,5 @@
+|**Total:** ___
+
 | Date | Accomplished | Time|
 |---|---|---|
 |3/26/19|Planning Game Specifications|45 mins|
@@ -7,3 +9,4 @@
 |3/30/19 -3/31/19|Drew Map, Updated classes| 8:45-2: 32|
 |4/1/19| Worked on Model | 2:00-3:37|
 |4/1/19| Finished Game Model Document| 8:00-10:00|
+|4/2/19| Game Movement Design | 3:00-4:00|
