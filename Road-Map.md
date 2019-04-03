@@ -21,7 +21,7 @@ Due 4/15/19
 | Animations | Required | Zach Day | Not Started |
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
-| Collision Management | Required | Zach Tapp | In Progres |
+| Collision Management | Required | Zach Tapp | In Progress |
 | Binder Implementation | Required | Melchisedek | In Progress |
 | Object Serialization | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Not Started |
