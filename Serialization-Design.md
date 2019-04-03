@@ -1,4 +1,4 @@
-A game file can be described as follows. The first line is always "BEGIN". The last line is always "END". The first seven (7) lines after BEGIN describe properties of the Game object where Loading and Saving takes place. The next two lines are the number of AI characters and walls. Every line thereafter is a new object in the Game.
+A game file can be described as follows. The first line is always "BEGIN". The last line is always "END". The first six (6) lines after BEGIN describe properties of the Game object where Loading and Saving takes place. The next two lines are the number of AI characters and walls. Every line thereafter is a new object in the Game.
 
 The first word in an object line is the object's type. The properties of an object are separated by ','. A property begins with a word followed by an '!'. If a property holds a class with its own properties, the value of the property is held between '[' and ']' In a dictionary property, the key and value are separated by a ':' and Key-Value pairs are separated by ';'. Items in a list or array are also separated by ';'
 
@@ -24,8 +24,6 @@ COMPOSURE!3
 TIME!400
 
 NUMITEMS!2
-
-STARTPOINT!0,0
 
 ISCHEATON!TRUE
 
