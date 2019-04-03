@@ -1,4 +1,6 @@
-A game file can be described as follows. The first line is always "BEGIN". The last line is always "END". Each object is separated by a new line. The first word in an object line is the object's type. The properties of an object are separated by ','. In a dictionary property, the key and value are separated by a ':' and Key-Value pairs are separated by ';'. The first seven (7) lines after BEGIN describe properties of the Game object where Loading and Saving takes place. 
+A game file can be described as follows. The first line is always "BEGIN". The last line is always "END". The first seven (7) lines after BEGIN describe properties of the Game object where Loading and Saving takes place. The next two lines are the number of AI characters and walls. Every line thereafter is a new object in the Game.
+
+The first word in an object line is the object's type. The properties of an object are separated by ','. A property begins with a word followed by an '!'. If a property holds a class with its own properties, the value of the property is held between '[' and ']' In a dictionary property, the key and value are separated by a ':' and Key-Value pairs are separated by ';'. 
 
 [Unit Tests](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/SerialzationUnitTests.cs)
 
@@ -9,32 +11,30 @@ A game file can be described as follows. The first line is always "BEGIN". The l
 ## Load Unit Test File
 BEGIN
 
-200
+CURRSCORE!200
 
-1500
+HIGHSCORE!1500
 
-3
+COMPOSURE!3
 
-400
+TIME!400
 
-2
+NUMITEMS!2
 
-0,0
+STARTPOINT!0,0
 
-FALSE
+ISCHEATON!TRUE
 
-BUILDING,WIDTH,LENGTH,NAME:ITEMS;NAME:ITEMS
+NUMAI!1
 
-PLAYER,INVENTORY1,INVENTORY2,INVENTORY3,INVENTORY4
+NUMWALLS!1
 
-AI
+BUILDING,WIDTH!2700,LENGTH!7300,COLLECTION!NAME:[INVENTORYITEM,BADGE,badge.png,TRUE];NAME:[INVENTORYITEM,HAMMER,hammer.png,FALSE],[INVENTORYITEM,BOOK,book.png,TRUE]
 
-WALLS,WIDTH,LENGTH,POSX,POSY,ORIENTATION
+PLAYER,HEALTH!3,DAMAGE!1,SPEED!30,INVENTORY![INVENTORYITEM,BADGE,badge.png,TRUE];[INVENTORYITEM,BOOK,book.png,TRUE]
 
-INVENTORYITEM,NAME,IMAGE,POSX,POSY,FOUND
+AI,HEALTH!1,DAMAGE!1,SPEED!25
 
-DECOYITEM,NAME,IMAGE,POSX,POSY,FOUND
-
-BINDER,NAME,IMAGE,POSX,POSY,FOUND
+WALLS,LENGTH!50,POSX!40,POSY!40,ORIENTATION!VERTICAL
 
 END
