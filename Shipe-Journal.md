@@ -1,6 +1,6 @@
 ## This is the time journal for Colten Shipe
 
-## Current time total: 720 minutes
+## Current time total: 730 minutes
 
 |Date|Accomplished|Time (minutes)|
 |---|---|---|
@@ -11,4 +11,4 @@
 | 3-29-19| Added classes and methods to VS project | 75 |
 | 3-30-19| Worked on game design | 180 |
 | 4-1-19| Worked on title and help screens | 110 |
-| 4-2-19| Worked on high scores | 140 |
+| 4-2-19| Worked on high scores | 150 |
