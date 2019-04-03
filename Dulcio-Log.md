@@ -1,4 +1,5 @@
-|**Total:** ___
+|**Total:**| |
+|---|---|
 
 | Date | Accomplished | Time|
 |---|---|---|
