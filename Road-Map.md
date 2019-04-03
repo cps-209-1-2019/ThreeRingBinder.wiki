@@ -4,7 +4,7 @@ Due 4/8/19
 | Feature | Type | Developer | Status |
 | --- | --- | --- | --- |
 | Basic Game Map | Required | Melchisedek | In Progress |
-| Basic Object Movements | Required | Zach Tapp | Not Started |
+| Basic Object Movements | Required | Zach Tapp | In Progress |
 | Artwork | Required | Zach Day | In Progress |
 | Basic Save/Load | Required | Zach Day | In Progress |
 | Title Screen | Required | Colten | In Progress |
@@ -21,14 +21,14 @@ Due 4/15/19
 | Animations | Required | Zach Day | Not Started |
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
-| Collision Management | Required | Zach Tapp | Not Started |
+| Collision Management | Required | Zach Tapp | In Progres |
 | Binder Implementation | Required | Melchisedek | In Progress |
 | Object Serialization | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Not Started |
-| Help Screen | Required | Colten | Not Started |
+| Help Screen | Required | Colten | In Progress |
 | New High Score Screen | Required | Colten | In Progress |
 | High Score List Screen | Required | Colten | In Progress |
-| Pause Screen | Optional | Colten | Not Started |
+| Pause Screen | Optional | Colten | In Progress |
 
 ## Release Candidate
 Due 4/22/19
@@ -36,7 +36,7 @@ Due 4/22/19
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
 | Full Level Progression | Required | Melchisedek | Not Started |
-| Full Save/Load | Optional | Colten | Not Started |
+| Full Save/Load | Optional | Zach Day | In Progress |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
 
