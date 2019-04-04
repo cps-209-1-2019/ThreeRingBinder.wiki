@@ -1,6 +1,6 @@
 |Stage|Total|
 |---|---|
-|Design |  |
+|Design | **13** |
 |Alpha | |
 |Beta| |
 |Release Candidate| |
