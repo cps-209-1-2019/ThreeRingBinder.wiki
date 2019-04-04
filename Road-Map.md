@@ -7,7 +7,7 @@ Due 4/8/19
 | Basic Object Movements | Required | Zach Tapp | In Progress |
 | Artwork | Required | Zach Day | In Progress |
 | Basic Save/Load | Required | Zach Day | In Progress |
-| Title Screen | Required | Colten | In Progress |
+| Title Screen | Required | Colten | Done |
 | High Score | Required | Colten | In Progress |
 
 ## Beta
