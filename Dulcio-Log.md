@@ -1,6 +1,6 @@
 |Stage|Total|
 |---|---|
-|Design | **13** |
+|Design | **13 hours** |
 |Alpha | |
 |Beta| |
 |Release Candidate| |
