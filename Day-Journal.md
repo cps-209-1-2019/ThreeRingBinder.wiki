@@ -10,3 +10,5 @@
 |3/30/2019|Created more game sprites and worked on serialization|4|
 |3/31/2019|More work on serialization|1|
 |4/1/2019|Work on serialization, Save, Load, and save file|1.5|
+|4/3/2019|Work on Load for Game.cs, Deserialize for Building.cs|3|
+|4/4/2019|Work on Deserialize for Building.cs|2|
