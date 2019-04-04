@@ -17,4 +17,4 @@
 |4/1/19| Finished Game Model Document| 8:00-10:00|
 |4/2/19| Game Movement Design | 3:00-4:00|
 |4/3/19| Building Object Movements | 2:00-3:50|
-|4/3/19| TBD| 2:00-4:30|
+|4/3/19| Transformation Testing | 2:00-4:30|
