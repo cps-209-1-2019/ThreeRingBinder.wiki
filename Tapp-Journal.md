@@ -5,3 +5,6 @@
 | 3/28/19| Planning what is included in Game | 1 hr |
 | 3/30/19 | Class Design | 1 hr |
 | 4/1/19 | Game Model Work | 3 hr |
+| 4/3/19 | Player Movement | 2 hr |
+| 4/4/19 | Block Detection/GUI |  |
+| | Total Time | 8 hr, 45 min |
