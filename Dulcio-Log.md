@@ -1,5 +1,10 @@
-|**Total:**| |
+|Stage| **Total:**|
 |---|---|
+|Design |  |
+|Alpha | |
+|Beta| |
+|Release Candidate| |
+|Final Release| |
 
 | Date | Accomplished | Time|
 |---|---|---|
