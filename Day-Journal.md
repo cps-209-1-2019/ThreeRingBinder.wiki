@@ -12,3 +12,5 @@
 |4/1/2019|Work on serialization, Save, Load, and save file|1.5|
 |4/3/2019|Work on Load for Game.cs, Deserialize for Building.cs|3|
 |4/4/2019|Work on Deserialize for Building.cs|2|
+
+Total: 19 Hrs
