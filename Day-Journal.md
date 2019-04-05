@@ -1,5 +1,7 @@
 # Day Journal
 
+Total: 19 Hrs
+
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
 |3/25/2019|Set up team organization and Wiki. Made game sketch|1|
@@ -12,5 +14,3 @@
 |4/1/2019|Work on serialization, Save, Load, and save file|1.5|
 |4/3/2019|Work on Load for Game.cs, Deserialize for Building.cs|3|
 |4/4/2019|Work on Deserialize for Building.cs|2|
-
-Total: 19 Hrs
