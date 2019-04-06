@@ -15,3 +15,4 @@
 | 4-3-19| Worked on high scores | 160 |
 | 4-4-19| Worked on auxiliary screens | 170 |
 | 4-5-19| Worked on GUI movements and high scores | 175 |
+| 4-6-19| Worked on Model movements | 250 |
