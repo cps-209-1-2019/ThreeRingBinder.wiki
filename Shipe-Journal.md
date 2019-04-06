@@ -1,6 +1,6 @@
 ## This is the time journal for Colten Shipe
 
-## Current time total: 1060 minutes
+## Current time total: 1235 minutes
 
 |Date|Accomplished|Time (minutes)|
 |---|---|---|
@@ -14,3 +14,4 @@
 | 4-2-19| Worked on high scores | 150 |
 | 4-3-19| Worked on high scores | 160 |
 | 4-4-19| Worked on auxiliary screens | 170 |
+| 4-5-19| Worked on GUI movements and high scores | 175 |
