@@ -19,4 +19,6 @@
 |4/3/19| Building Object Movements | 2:00-3:50|
 |4/4/19| Transformation Testing | 2:00-4:30|
 |4/4/19| Building Design | 2:30-3:50|
-|4/5/19| Transformation Testing | 3:00-|
+|4/5/19| Transformation Testing | 3:00-4:00|
+|4/6/19| Data Binding |7:01-8:30|
+|4/6/19| Data Binding/ Library Design| 1:30-5:45 |
