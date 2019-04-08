@@ -4,9 +4,9 @@ Due 4/8/19
 | Feature | Type | Developer | Status |
 | --- | --- | --- | --- |
 | Basic Game Map | Required | Melchisedek | In Progress |
-| Basic Object Movements | Required | Zach Tapp | In Progress |
+| Basic Object Movements | Required | Zach Tapp | Done |
 | Artwork | Required | Zach Day | In Progress |
-| Basic Save/Load | Required | Zach Day | In Progress |
+| Basic Save/Load | Required | Zach Day | Done |
 | Title Screen | Required | Colten | Done |
 | High Score | Required | Colten | Done |
 
