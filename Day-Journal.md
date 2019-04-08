@@ -1,6 +1,6 @@
 # Day Journal
 
-Total: 22.5 Hrs
+Total: 23.5 Hrs
 
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
@@ -16,3 +16,4 @@ Total: 22.5 Hrs
 |4/4/2019|Work on Deserialize for Building.cs|2|
 |4/5/2019|Work on Deserialize for Building class and InventoryItem class.|2|
 |4/6/2019|Finish work on Deserialize for Building and InventoryItem. Updated testing for Game.Load|1.5|
+|4/7/2019|Finished basic Load and Save methods|1|
