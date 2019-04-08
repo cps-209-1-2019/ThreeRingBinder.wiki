@@ -75,7 +75,7 @@ The cheat mode modifies the game in three ways:
 ## Artificial Intelligence
 The AI in this game consists of the Psi Zeta Chi Bullfrogs.
 Each Psi Zeta member patrols a predetermined path. However, when the player comes within
-75 pixels of a member, the Bullfrog abandons its patrol path and chases the player. Psi Zeta members
+200 pixels of a member, the Bullfrog abandons its patrol path and chases the player. Psi Zeta members
 have a slightly slower speed than that of the player. When within 30 pixels of the player,
 a Bullfrog attacks the player by whipping a scarf. After three seconds, if the player is still within
 30 pixels, the Bullfrog attacks again.
