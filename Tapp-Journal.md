@@ -8,4 +8,4 @@
 | 4/3/19 | Player Movement | 2 hr |
 | 4/4/19 | Block Detection/GUI | 2 hr |
 | 4/5/19 | AI Movement | 2 hr |
-| | Total Time | 10 hr, 45 min |
+| | Total Time | 12 hr, 45 min |
