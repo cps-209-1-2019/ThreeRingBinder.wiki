@@ -9,4 +9,4 @@
 | 4/4/19 | Block Detection/GUI | 2 hr |
 | 4/5/19 | AI Movement | 2 hr |
 | 4/8/19 | AI into GUI/Bug Fixing | 2 hr |
-| | Total Time | 12 hr, 45 min |
+| | Total Time | 14 hr, 45 min |
