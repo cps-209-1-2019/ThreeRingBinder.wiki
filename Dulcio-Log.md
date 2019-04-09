@@ -22,3 +22,5 @@
 |4/5/19| Transformation Testing | 3:00-4:00|
 |4/6/19| Data Binding |7:01-8:30|
 |4/6/19| Data Binding/ Library Design| 1:30-5:45 |
+|4/8/19| Property Blocks Update | 2:00-3:50|
+|4/8/19| Basic FA Building Plans| 7:20-8:02|
