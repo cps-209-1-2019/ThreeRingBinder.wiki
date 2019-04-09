@@ -23,12 +23,12 @@ Due 4/15/19
 | Collision Management | Required | Zach Tapp | In Progress |
 | Binder Implementation | Required | Melchisedek | In Progress |
 | Object Serialization | Required | Zach Day | In Progress |
-| About Screen | Required | Colten | In Progress |
-| Help Screen | Required | Colten | In Progress |
+| About Screen | Required | Colten | Done |
+| Help Screen | Required | Colten | Done |
 | New High Score Screen | Required | Colten | In Progress |
-| High Score List Screen | Required | Colten | In Progress |
+| High Score List Screen | Required | Colten | Done |
 | Artwork | Required | Zach Day | In Progress |
-| Pause Screen | Optional | Colten | In Progress |
+| Pause Screen | Optional | Colten | Done |
 | Instruction Screen | Optional | Colten | In Progress |
 
 ## Release Candidate
