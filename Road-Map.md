@@ -5,7 +5,6 @@ Due 4/8/19
 | --- | --- | --- | --- |
 | Basic Game Map | Required | Melchisedek | Done |
 | Basic Object Movements | Required | Zach Tapp | Done |
-| Artwork | Required | Zach Day | In Progress |
 | Basic Save/Load | Required | Zach Day | Done |
 | Title Screen | Required | Colten | Done |
 | High Score | Required | Colten | Done |
@@ -30,6 +29,7 @@ Due 4/15/19
 | High Score List Screen | Required | Colten | In Progress |
 | Pause Screen | Optional | Colten | In Progress |
 | Instruction Screen | Optional | Colten | In Progress |
+| Artwork | Required | Zach Day | In Progress |
 
 ## Release Candidate
 Due 4/22/19
