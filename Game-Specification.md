@@ -42,7 +42,7 @@ The difficulty is divided into Easy, Medium, and Hard. The difficulty increases 
 | Escape | Pause Game
 
 ## Object Interaction
-When the player presses 'X' when the character is within 10 pixels of an object, the object disappears from the game floor and is added to the object inventory. To switch between the item in the inventory that is currently in use, the player presses the number keys (1, 2, 3, and 4) If a fifth object is added to the inventory, the fourth object is pushed off to create room. When the player uses the correct object within 40 pixels of the location that holds the binder ring, the ring will appear, and the level will be completed.
+When the player presses 'X' when the character is within 10 pixels of an object, the object disappears from the game floor and is added to the object inventory. To switch between the item in the inventory that is currently in use, the player presses the number keys (1, 2, 3, and 4) If a fifth object is added to the inventory, the fourth object is pushed off to create room. When the player uses the correct object within 250 pixels of the location that holds the binder ring, the ring will appear, and the level will be completed.
 
 ## Scoring
 The basic algorithm for a player's score is as follows:
