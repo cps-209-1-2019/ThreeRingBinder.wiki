@@ -5,7 +5,7 @@ Due 4/8/19
 | --- | --- | --- | --- |
 | Basic Game Map | Required | Melchisedek | Done |
 | Basic Object Movements | Required | Zach Tapp | Done |
-| Basic Save/Load | Required | Zach Day | Done |
+| Save/Load Unit Tests | Required | Zach Day | Done |
 | Title Screen | Required | Colten | Done |
 | High Score | Required | Colten | Done |
 
@@ -14,15 +14,17 @@ Due 4/15/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
-| Character Actions | Required | Zach Tapp | Not Started |
-| AI Actions | Required | Zach Tapp | Not Started |
+| Airplane Throwing | Required | Zach Tapp | Not Started |
+| Finding Binder Ring | Required | Zach Tapp | Not Started |
+| AI Attack | Required | Zach Tapp | Not Started |
+| AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Melchisedek | Not Started |
 | Animations | Required | Zach Day | Not Started |
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
 | Collision Management | Required | Zach Tapp | In Progress |
 | Binder Implementation | Required | Melchisedek | In Progress |
-| Object Serialization | Required | Zach Day | In Progress |
+| Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
 | Help Screen | Required | Colten | Done |
 | New High Score Screen | Required | Colten | In Progress |
