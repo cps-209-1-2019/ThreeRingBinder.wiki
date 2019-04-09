@@ -27,9 +27,9 @@ Due 4/15/19
 | Help Screen | Required | Colten | In Progress |
 | New High Score Screen | Required | Colten | In Progress |
 | High Score List Screen | Required | Colten | In Progress |
+| Artwork | Required | Zach Day | In Progress |
 | Pause Screen | Optional | Colten | In Progress |
 | Instruction Screen | Optional | Colten | In Progress |
-| Artwork | Required | Zach Day | In Progress |
 
 ## Release Candidate
 Due 4/22/19
