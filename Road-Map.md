@@ -18,6 +18,8 @@ Due 4/15/19
 | Riddles | Required | ?? | Not Started |
 | Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | Not Started |
+| AI Walking | Required | Colten | Not Started |
+| Player Walking| Required | Colten | In Progress |
 | AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Colten | Done |
 | Animations | Required | Zach Day | Not Started |
