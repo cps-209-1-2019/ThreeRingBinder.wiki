@@ -39,6 +39,7 @@ Due 4/22/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
+| Player Lives | Required | Colten | Not Started |
 | Full Level Progression | Required | Melchisedek | Not Started |
 | Full Save/Load | Optional | Zach Day | In Progress |
 | Easter Eggs | Optional | Zach Day | Not Started |
