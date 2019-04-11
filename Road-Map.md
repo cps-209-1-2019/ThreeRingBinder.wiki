@@ -27,7 +27,7 @@ Due 4/15/19
 | Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
 | Help Screen | Required | Colten | Done |
-| New High Score Screen | Required | Colten | In Progress |
+| New High Score Screen | Required | Colten | Done |
 | High Score List Screen | Required | Colten | Done |
 | Artwork | Required | Zach Day | In Progress |
 | Pause Screen | Optional | Colten | Done |
