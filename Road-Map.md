@@ -15,7 +15,8 @@ Due 4/15/19
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
 | Airplane Throwing | Required | Zach Tapp | Not Started |
-| Finding Binder Ring | Required | Zach Tapp | Not Started |
+| Riddles | Required | ?? | Not Started |
+| Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | Not Started |
 | AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Colten | Done |
