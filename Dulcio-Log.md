@@ -24,3 +24,6 @@
 |4/6/19| Data Binding/ Library Design| 1:30-5:45 |
 |4/8/19| Property Blocks Update | 2:00-3:50|
 |4/8/19| Basic FA Building Plans| 7:20-8:02|
+| | **Finished Alpha**| |
+|4/10/19| TBD | 2:20-2:50|
+|||3:10-3:50|
