@@ -1,6 +1,6 @@
 # Day Journal
 
-Total: 25.5 Hrs
+Total: 28.5 Hrs
 
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
