@@ -18,7 +18,7 @@ Due 4/15/19
 | Finding Binder Ring | Required | Zach Tapp | Not Started |
 | AI Attack | Required | Zach Tapp | Not Started |
 | AI Placing | Required | Zach Tapp | In Progress |
-| Object Usage | Required | Melchisedek | Not Started |
+| Object Usage | Required | Colten | Done |
 | Animations | Required | Zach Day | Not Started |
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
