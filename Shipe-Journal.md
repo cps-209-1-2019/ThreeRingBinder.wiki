@@ -20,3 +20,4 @@
 | 4-9-19| Worked on item usage | 150 |
 | 4-10-19| Worked on items and binder ring | 150 |
 | 4-11-19| Worked character movements | 130 |
+| 4-12-19| Worked character animations | 100 |
