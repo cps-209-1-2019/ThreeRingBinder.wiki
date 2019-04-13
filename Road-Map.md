@@ -19,14 +19,13 @@ Due 4/15/19
 | Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | Not Started |
 | AI Walking | Required | Colten | In Progress |
-| Player Walking| Required | Colten | In Progress |
+| Player Walking| Required | Colten | Done |
 | AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Colten | Done |
 | Animations | Required | Colten Shipe | In Progress |
-| Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
-| Cheat Mode | Required | Melchisedek | Not Started |
+| Basic Level Progression | Required | Melchisedek | In Progress |
+| Cheat Mode | Required | Colten | In Progress |
 | Collisions with walls | Required | Zach Tapp | In Progress |
-| Binder Implementation | Required | Melchisedek | In Progress |
 | Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
 | Help Screen | Required | Colten | Done |
