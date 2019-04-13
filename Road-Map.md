@@ -14,18 +14,18 @@ Due 4/15/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
-| Airplane Throwing | Required | Zach Tapp | Not Started |
-| Riddles | Required | ?? | Not Started |
+| Airplane Throwing | Required | Zach Tapp | In Progress |
+| Riddles | Required | Zach Day | Not Started |
 | Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | Not Started |
-| AI Walking | Required | Colten | Not Started |
+| AI Walking | Required | Colten | In Progress |
 | Player Walking| Required | Colten | In Progress |
 | AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Colten | Done |
-| Animations | Required | Zach Day | Not Started |
+| Animations | Required | Colten Shipe | In Progress |
 | Basic Level Progression | Required | Zach Tapp, Melchisedek | Not Started |
 | Cheat Mode | Required | Melchisedek | Not Started |
-| Collision Management | Required | Zach Tapp | In Progress |
+| Collisions with walls | Required | Zach Tapp | In Progress |
 | Binder Implementation | Required | Melchisedek | In Progress |
 | Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
