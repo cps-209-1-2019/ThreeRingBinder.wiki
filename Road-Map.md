@@ -17,7 +17,7 @@ Due 4/15/19
 | Airplane Throwing | Required | Zach Tapp | In Progress |
 | Riddles | Required | Zach Day | In Progress |
 | Finding Binder Ring | Required | Colten | Done |
-| AI Attack | Required | Zach Tapp | Not Started |
+| AI Attack | Required | Zach Tapp | In Progress |
 | AI Walking | Required | Colten | In Progress |
 | Player Walking| Required | Colten | Done |
 | AI Placing | Required | Zach Tapp | In Progress |
