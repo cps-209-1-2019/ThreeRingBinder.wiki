@@ -30,4 +30,4 @@
 |4/12/19 | Background Update | 2:00-3:40 |
 |4/12/19 | Building Maps | 9:09- 10:00|
 |4/13/19 | Timer Implementations | 2:00-5:16 |
-|4/14/19 | TBD | 12:30- 1:30 |
+|4/14/19 | Added Maze | 12:30-2:10 |
