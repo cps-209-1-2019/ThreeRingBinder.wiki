@@ -28,4 +28,6 @@
 |4/11/19| Background Update | 2:20-2:50|
 |||3:10-3:50|
 |4/12/19 | Background Update | 2:00-3:40 |
-|4/12/19 | Building Maps | 9:09- |
+|4/12/19 | Building Maps | 9:09- 10:00|
+|4/13/19 | Timer Implementations | 2:00-5:16 |
+|4/14/19 | TBD | 12:30- 1:30 |
