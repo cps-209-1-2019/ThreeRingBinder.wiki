@@ -31,7 +31,8 @@ Due 4/15/19
 | Help Screen | Required | Colten | Done |
 | New High Score Screen | Required | Colten | Done |
 | High Score List Screen | Required | Colten | Done |
-| Artwork | Required | Zach Day | In Progress |
+| Artwork for Marcus | Required | Zach Day | Done |
+| Artwork for AI | Required | Zach Day | Done |
 | Pause Screen | Optional | Colten | Done |
 | Instruction Screen | Optional | Colten | Done |
 | Game Over Screen | Optional | Colten | Done |
@@ -46,6 +47,10 @@ Due 4/22/19
 | Full Save/Load | Optional | Zach Day | In Progress |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
+| Artwork for Items | Required | Zach Day | In Progress |
+| Artwork for Cheat Mode | Optional | Zach Day | Not Started |
+| Cheat Mode Animations | Optional | Colten | Not Started |
+
 
 ## Key Responsibilities
 | Game Play: Characters | Game Play: Environment | Serialization | Auxiliary Screens |
