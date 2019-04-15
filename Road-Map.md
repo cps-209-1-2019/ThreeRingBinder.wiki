@@ -34,6 +34,7 @@ Due 4/15/19
 | Artwork | Required | Zach Day | In Progress |
 | Pause Screen | Optional | Colten | Done |
 | Instruction Screen | Optional | Colten | Done |
+| Game Over Screen | Optional | Colten | Done |
 
 ## Release Candidate
 Due 4/22/19
