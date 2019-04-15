@@ -1,6 +1,6 @@
 ## This is the time journal for Colten Shipe
 
-## Current time total: 2390 minutes
+## Current time total: 2540 minutes (about 43 hours)
 
 |Date|Accomplished|Time (minutes)|
 |---|---|---|
