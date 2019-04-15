@@ -18,14 +18,14 @@ Due 4/15/19
 | Riddles | Required | Zach Day | In Progress |
 | Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | In Progress |
-| AI Walking | Required | Colten | In Progress |
+| AI Walking | Required | Zach Tapp | Done |
 | Player Walking| Required | Colten | Done |
 | AI Placing | Required | Zach Tapp | In Progress |
 | Object Usage | Required | Colten | Done |
-| Animations | Required | Colten Shipe | In Progress |
+| Animations | Required | Colten Shipe | Done |
 | Basic Level Progression | Required | Melchisedek | In Progress |
 | Cheat Mode | Required | Colten | In Progress |
-| Collisions with walls | Required | Zach Tapp | In Progress |
+| Collisions with walls | Required | Zach Tapp | Done |
 | Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
 | Help Screen | Required | Colten | Done |
@@ -33,7 +33,7 @@ Due 4/15/19
 | High Score List Screen | Required | Colten | Done |
 | Artwork | Required | Zach Day | In Progress |
 | Pause Screen | Optional | Colten | Done |
-| Instruction Screen | Optional | Colten | In Progress |
+| Instruction Screen | Optional | Colten | Done |
 
 ## Release Candidate
 Due 4/22/19
