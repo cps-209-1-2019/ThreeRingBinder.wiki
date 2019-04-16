@@ -31,3 +31,5 @@
 |4/12/19 | Building Maps | 9:09- 10:00|
 |4/13/19 | Timer Implementations | 2:00-5:16 |
 |4/14/19 | Added Maze | 12:30-2:10 |
+|4/15/19 | Worked on LibPlans| 2:20-3:50 |
+|4/15/19 | Finished LibPlans | 6:50 - 9:40 |
