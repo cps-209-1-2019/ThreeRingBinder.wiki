@@ -15,18 +15,15 @@ Due 4/15/19
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
 | Airplane Throwing | Required | Zach Tapp | Done |
-| Riddles | Required | Zach Day | In Progress |
 | Finding Binder Ring | Required | Colten | Done |
-| AI Attack | Required | Zach Tapp | In Progress |
+| AI Attack | Required | Zach Tapp | Done |
 | AI Walking | Required | Zach Tapp | Done |
 | Player Walking| Required | Colten | Done |
-| AI Placing | Required | Zach Tapp | In Progress |
+| Basic AI Placing | Required | Zach Tapp | Done |
 | Object Usage | Required | Colten | Done |
 | Animations | Required | Colten Shipe | Done |
-| Basic Level Progression | Required | Melchisedek | In Progress |
-| Cheat Mode | Required | Colten | In Progress |
+| Basic Level Progression | Required | Melchisedek | Done |
 | Collisions with walls | Required | Zach Tapp | Done |
-| Save/Load | Required | Zach Day | In Progress |
 | About Screen | Required | Colten | Done |
 | Help Screen | Required | Colten | Done |
 | New High Score Screen | Required | Colten | Done |
@@ -42,11 +39,14 @@ Due 4/22/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
+| Save/Load | Required | Zach Day | In Progress |
 | Player Lives | Required | Colten | Not Started |
 | Full Level Progression | Required | Melchisedek | Not Started |
 | Full Save/Load | Optional | Zach Day | In Progress |
+| Riddles | Required | Zach Day | In Progress |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
+| Cheat Mode | Required | Colten | In Progress |
 | Artwork for Items | Required | Zach Day | In Progress |
 | Artwork for Cheat Mode | Optional | Zach Day | Not Started |
 | Cheat Mode Animations | Optional | Colten | Not Started |
