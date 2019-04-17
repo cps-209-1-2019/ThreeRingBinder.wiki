@@ -25,3 +25,4 @@
 | 4-14-19| Added Game Over screen | 45 |
 | 4-15-19| Added Attack Animations | 220 |
 | 4-16-19| Improved Game Screens | 145 |
+| 4-17-19| Improved High Scores | 70 |
