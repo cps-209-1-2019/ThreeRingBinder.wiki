@@ -1,6 +1,6 @@
 # Day Journal
 
-Total: 36.5 Hrs
+Total: 41 Hrs
 
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
@@ -23,3 +23,6 @@ Total: 36.5 Hrs
 |4/12/2019|Artwork and animations. Some serialization|1.5|
 |4/13/2019|Artwork and Serialization|2.5|
 |4/15/2019|Fixing Load method|4|
+|4/16/2019|Fixing Load method|1|
+|4/17/2019|Fixing Load and save methods|2|
+|4/18/2019|Load works, broke picking up the items|1.5|
