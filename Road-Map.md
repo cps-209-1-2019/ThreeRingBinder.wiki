@@ -45,10 +45,8 @@ Due 4/22/19
 | Riddles | Required | Zach Day | In Progress |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
-| Cheat Mode | Required | Colten | In Progress |
+| Cheat Mode | Required | Colten | Done |
 | Artwork for Items | Required | Zach Day | In Progress |
-| Artwork for Cheat Mode | Optional | Zach Day | Not Started |
-| Cheat Mode Animations | Optional | Colten | Not Started |
 
 
 ## Key Responsibilities
