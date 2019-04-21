@@ -26,5 +26,6 @@
 | 4-15-19| Added Attack Animations | 220 |
 | 4-16-19| Improved Game Screens | 145 |
 | 4-17-19| Improved High Scores | 80 |
-| 4-17-19| Helped with serialization | 60 |
-| 4-17-19| Improved auxiliary screens | 50 |
+| 4-18-19| Helped with serialization | 60 |
+| 4-19-19| Improved auxiliary screens | 50 |
+| 4-20-19| Fixed Pause Screen | 15 |
