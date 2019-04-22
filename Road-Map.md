@@ -39,14 +39,14 @@ Due 4/22/19
 
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
-| Full Save/Load | Required | Zach Day | In Progress |
+| Full Save/Load | Required | Zach Day | Done |
 | Player Lives | Required | Colten | Done |
-| Full Level Progression | Required | Melchisedek | Not Started |
+| Full Level Progression | Required | Melchisedek | In Progress |
 | Riddles | Required | Zach Day | Done |
 | Easter Eggs | Optional | Zach Day | Not Started |
 | Boss Level | Optional | Zach Tapp | Not Started |
 | Cheat Mode | Required | Colten | Done |
-| Artwork for Items | Required | Zach Day | In Progress |
+| Artwork for Items | Required | Zach Day | Done |
 
 
 ## Key Responsibilities
