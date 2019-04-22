@@ -1,6 +1,6 @@
 # Day Journal
 
-Total: 41 Hrs
+Total: 48 Hrs
 
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
@@ -26,3 +26,6 @@ Total: 41 Hrs
 |4/16/2019|Fixing Load method|1|
 |4/17/2019|Fixing Load and save methods|2|
 |4/18/2019|Load works, broke picking up the items|1.5|
+|4/19/2019|Continued work on fixing Load|2|
+|4/20/2019|Fixing Load, artwork|2|
+|4/21/2019|Artwork|3|
