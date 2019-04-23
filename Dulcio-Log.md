@@ -3,7 +3,7 @@
 |Design | **13 hours** |
 |Alpha | **16 hours** |
 |Beta| **12 hours** |
-|Release Candidate| **16 hours**|
+|Release Candidate| **17 hours**|
 |Final Release| |
 
 | Date | Accomplished | Time|
