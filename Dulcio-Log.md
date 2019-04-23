@@ -33,6 +33,7 @@
 |4/14/19 | Added Maze | 12:30-2:10 |
 |4/15/19 | Worked on LibPlans| 2:20-3:50 |
 |4/15/19 | Finished LibPlans | 6:50-9:40 |
+| | **Completed Beta** | |
 |4/16/19 | Worked on Walls Placements | 2:00-3:50|
 |4/17/19 | GameScreen Arrangements | 2:50-3:50 |
 |4/19/19 | Worked on Maze | 9:01-10:09/ 11:20-1:10 |
