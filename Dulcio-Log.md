@@ -3,7 +3,7 @@
 |Design | **13 hours** |
 |Alpha | **16 hours** |
 |Beta| **12 hours** |
-|Release Candidate| |
+|Release Candidate| **18 hours**|
 |Final Release| |
 
 | Date | Accomplished | Time|
@@ -40,7 +40,6 @@
 |4/20/19 | Completed Maze | 11:24-1:00|
 | | | 2:52-4:01 |
 | | | 5:00-6:07 |
-| | | 8:25-11:30 |
 |4/21/19 | | 12:50-1:30 |
 | |Worked on Sound | 4:30-7:45 |
 | | | 8:50-10:29 |
