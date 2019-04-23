@@ -44,7 +44,6 @@ Due 4/22/19
 | Full Level Progression | Required | Melchisedek | Done |
 | Riddles | Required | Zach Day | Done |
 | Easter Eggs | Optional | Zach Day | Done |
-| Boss Level | Optional | Zach Tapp | Incomplete |
 | Cheat Mode | Required | Colten | Done |
 | Artwork for Items | Required | Zach Day | Done |
 
