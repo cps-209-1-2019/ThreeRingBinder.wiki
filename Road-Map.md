@@ -41,13 +41,12 @@ Due 4/22/19
 | Feature | Type | Developer(s) | Status |
 | --- | --- | --- | --- |
 | Full Save/Load | Required | Zach Day | Done |
-| Player Lives | Required | Colten | Done |
-| Full Level Progression | Required | Melchisedek | Done |
-| Riddles | Required | Zach Day | Done |
-| Easter Eggs | Optional | Zach Day | Done |
 | Cheat Mode | Required | Colten | Done |
 | Artwork for Items | Required | Zach Day | Done |
-
+| Full Level Progression | Required | Melchisedek | Done |
+| Player Lives | Required | Colten | Done |
+| Riddles | Required | Zach Day | Done |
+| Easter Eggs | Optional | Melchisedek | Done |
 
 ## Key Responsibilities
 | Game Play: Characters | Game Play: Environment | Serialization | Auxiliary Screens |
