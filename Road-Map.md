@@ -18,7 +18,8 @@ Due 4/15/19
 | Finding Binder Ring | Required | Colten | Done |
 | AI Attack | Required | Zach Tapp | Done |
 | AI Walking | Required | Zach Tapp | Done |
-| Player Walking| Required | Colten | Done |
+| Player Walking | Required | Zach Tapp | Done |
+| Player Animations | Required | Colten | Done |
 | Basic AI Placing | Required | Zach Tapp | Done |
 | Object Usage | Required | Colten | Done |
 | Animations | Required | Colten Shipe | Done |
