@@ -12,4 +12,8 @@
 | 4/12/19 | Player Movement | 2 hr |
 | 4/13/19 | Player Movement/Attack | 3 hr |
 | 4/15/19 | Player/AI Attack |4 hr 30 min |
-| | Total Time | 19 hr, 15 min |
+| 4/16/19 | Player Movement | 1 hr |
+| 4/17/19 | IsNotWall | 1 hr |
+| 4/19/19 | Debugging | 1 hr |
+| 4/22/19 | AI Smothing | 2 hr |
+| | Total Time | 24 hr, 15 min |
