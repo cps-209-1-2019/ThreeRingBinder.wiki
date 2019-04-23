@@ -32,4 +32,16 @@
 |4/13/19 | Timer Implementations | 2:00-5:16 |
 |4/14/19 | Added Maze | 12:30-2:10 |
 |4/15/19 | Worked on LibPlans| 2:20-3:50 |
-|4/15/19 | Finished LibPlans | 6:50 - 9:40 |
+|4/15/19 | Finished LibPlans | 6:50-9:40 |
+|4/16/19 | Worked on Walls Placements | 2:00-3:50|
+|4/17/19 | GameScreen Arrangements | 2:50-3:50 |
+|4/19/19 | Worked on Maze | 9:01-10:09/ 11:20-1:10 |
+|4/20/19 | Completed Maze | 11:24-1:00|
+| | | 2:52-4:01 |
+| | | 5:00-6:07 |
+| | | 8:25-11:30 |
+|4/21/19 | | 12:50-1:30 |
+| |Worked on Sound | 4:30-7:45 |
+| | | 8:50-10:29 |
+| | | 11:00-12:12 |
+|4/22/19| Finished Sounds/ Item Place | 2:00-3:50/ 7:45-9:35 |
