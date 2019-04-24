@@ -1,6 +1,6 @@
 # Day Journal
 
-Total: 50 Hrs
+Total: 55 Hrs
 
 |Date|Tasks Accomplished|Time Spent (in hours)|
 |---|---|---|
@@ -31,3 +31,4 @@ Total: 50 Hrs
 |4/21/2019|Artwork|3|
 |4/22/2019|Artwork|2|
 |4/23/2019|Bug Fixes|2|
+|4/24/2019|Bug Fixes|3|
