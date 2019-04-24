@@ -1,6 +1,6 @@
 ## This is the time journal for Colten Shipe
 
-## Current time total: 3445 minutes
+## Current time total: 3510 minutes
 
 |Date|Accomplished|Time (minutes)|
 |---|---|---|
@@ -31,4 +31,5 @@
 | 4-20-19| Fixed Pause Screen | 15 |
 | 4-21-19| Fixed Inventory Error | 85 |
 | 4-22-19| Various Improvements | 265 |
-| 4-23-19| Fixed small errors; made report | 115 |
+| 4-23-19| Fixed small errors | 70 |
+| 4-23-19| Fixed small errors; finalized code | 110 |
