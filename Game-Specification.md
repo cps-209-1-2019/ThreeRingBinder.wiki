@@ -78,7 +78,7 @@ a Bullfrog attacks the player by whipping a scarf. After three seconds, if the p
 150 pixels, the Bullfrog attacks again.
 
 ## Health 
-The player starts the game with four lives, depicted on the screen as hearts. Every time the player
+The player starts the game with three lives, depicted on the screen as hearts. Every time the player
 is attacked by a Psi Zeta member, the player loses a life.
 
 ## End of Game
