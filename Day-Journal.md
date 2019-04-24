@@ -30,4 +30,4 @@ Total: 50 Hrs
 |4/20/2019|Fixing Load, artwork, riddles|2|
 |4/21/2019|Artwork|3|
 |4/22/2019|Artwork|2|
-|4/23|2019|Bug Fixes|2|
+|4/23/2019|Bug Fixes|2|
