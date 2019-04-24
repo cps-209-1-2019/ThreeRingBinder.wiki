@@ -4,7 +4,7 @@ This document holds the design for the game
 The user controls the player named Marcus.
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/Marcus.png)
 
-The Psi Zeta Bullfrog members will be controlled by artificial intelligence. They attack Marcus when he approaches them.
+The Psi Zeta Bullfrog members are controlled by artificial intelligence. They attack Marcus when he approaches them.
 
 
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/PsiZeta.png)
@@ -17,19 +17,17 @@ To attack and shame a Psi Zeta member, Marcus throws a paper airplane at him. Th
 ![](https://github.com/cps-209-1-2019/ThreeRingBinder/blob/master/GameSprites/paperAirplane.png)
 
 ## Sounds
-The sounds are of a paper airplane hitting, scarf hitting, and some background music.   
+The sounds are for paper airplane hitting, scarf whipping, new level, and game over.   
 [Where they are stored.](https://github.com/cps-209-1-2019/ThreeRingBinder/tree/master/Sounds)   
 ## Story
 At Bill John’s University, a legend has passed the ears of every student, professor, and staff member who has set foot on the campus. The legend tells of a binder that gives its owner the ability to perfectly recall any knowledge put into it. Recently, a student has discovered what may be the first piece of the binder. After all, when you went from being a C student to an A student after picking up a clip ring you needed for some Heritage of Peoples notecards, you realized that the legend may be true after all. Using a clue derived from the ring, you begin your search for the other two rings and the binder itself. But you must hurry and be careful because the Gamma Psi Zeta Bullfrogs have heard of your discovery and they want it for themselves. Be on the lookout for their trademark aqua-orange scarf.
 
-In Legend of the Three Ring Binder, a time-based adventure game, you will search three buildings to find an item and a location reveal a piece of the binder. You have been given a riddle that cryptically explains where you can find the piece. But you’re against the clock. You still need time to study, and Psi Zeta members are looking for the piece as well.
+In Legend of the Three Ring Binder, a time-based adventure game, you will search three buildings to find an item and a location reveal a piece of the binder. You have been given a riddle that cryptically explains where you can find the piece, and with what object. But you’re against the clock. You still need time to study, and Psi Zeta members are looking for the piece as well.
 
 ## Gameplay
 Gameplay begins with pressing “New Game,” selecting a difficulty and entering a name. The world is presented in a top-down view. Players can move the character up, down, left, and right. When the character "moves," the sprite stays in the center of the screen and the environment moves behind the character sprite. Certain objects can be picked and added to the inventory. The player has a riddle that hints to the location of an item to collect and a place to use that item. When the correct item is used in the correct place, the piece is revealed.
 
-Psi Zeta members roam the buildings and will try to stop you. To do this, they will whip their scarves at you, causing you to lose your composure. Lose it all, and you will be shamed and have to restart the level. You can defend yourself using your paper airplane throwing skills. You have developed special "inked" paper airplanes that you can throw at Psi Zeta members to instead shame them. They do not want to get ink on their fabulous clothing.
-
-The difficulty is divided into Easy, Medium, and Hard. The difficulty increases by increasing the number of inked paper airplanes you must hit a Psi Zeta member with to shame them and decreasing the time to finish the level.
+Psi Zeta members roam the buildings and will try to stop you. To do this, they will whip their scarves at you, causing you to lose your composure. Lose it all, and you will be shamed and have to restart the game. You can defend yourself using your paper airplane throwing skills. You have developed special "inked" paper airplanes that you can throw at Psi Zeta members to instead shame them. They do not want to get ink on their fabulous clothing.
 
 ## Player Controls
 
@@ -76,9 +74,9 @@ The cheat mode modifies the game in three ways:
 The AI in this game consists of the Psi Zeta Chi Bullfrogs.
 Each Psi Zeta member patrols a predetermined path. However, when the player comes within
 200 pixels of a member, the Bullfrog abandons its patrol path and chases the player. Psi Zeta members
-have a slightly slower speed than that of the player. When within 30 pixels of the player,
+have a slightly slower speed than that of the player. When within 150 pixels of the player,
 a Bullfrog attacks the player by whipping a scarf. After three seconds, if the player is still within
-30 pixels, the Bullfrog attacks again.
+150 pixels, the Bullfrog attacks again.
 
 ## Health 
 The player starts the game with four lives, depicted on the screen as hearts. Every time the player
@@ -87,31 +85,31 @@ is attacked by a Psi Zeta member, the player loses a life.
 ## End of Game
 The player loses the game either by losing all of his lives or running out of time.
 
-The player wins the game by collecting the full three-ring binder.
+The player wins the game by finishing the three levels by collecting a ring for the binder each level.
 
 At the end of the game, a window will be displayed telling whether or not the player won the
 game and the points earned. The window will also have a button to allow the user to restart the
 game.
 
 ## Technical Specifications
-This game will be able to be played on a Windows machine.
+This game is able to be played on a Windows machine.
 
 ## Title Screen
 When the game is started, this window will appear. The user can choose the difficulty level with a slider.
-A start button will be displayed near the center of the window. Other buttons will include a button that links to the instructions window, a button to access the list of high scores, and a button to turn on cheat mode (default off).
+A new game button and a load game button are displayed near the center of the window. Other buttons include a button that links to the instructions window, a button to access the list of high scores, and a checkbox to turn on cheat mode (default off).
 
 ## Game Screen
 This window is where the actual gameplay is hosted. The player will be the center of the screen. Time tracker will be at the top left. A score tracker will be displayed at the top center of the screen. A health tracker will be at the top right of the screen. The player's inventory items will be displayed at the bottom left of the screen.
 
 ## Pause Screen
-This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," and "Help."
-A label with the current riddle will also be displayed.
+This window is displayed when the escape key is pressed. It has buttons for "Save Game," "Save and Quit," "Resume," "About," and "Help."
+A label with the current riddle is also be displayed.
 
 ## Help Screen
 This window is displayed when the user clicks the "Help" button in the Pause screen. This screen gives basic information on the game controls.
 
 ## High Score List Screen
-This screen will utilize the HighScore class to display the current high scores and the player names.
+This screen utilizes the HighScore class to display the current high scores and the player names.
 
 ## New High Score Screen
-This screen will be displayed at the end of the game if a new high score is achieved. It will provide a link to the high score list and an entry box to save the new score with the user's name.
+This screen will be displayed at the end of the game if a new high score is achieved. It will provide an entry box to save the new score with the user's name and a "Submit" button.
