@@ -65,8 +65,7 @@ The difficulty levels for this game are as follows:
 3 paper airplane hits necessary to shame Psi Zeta members.
 
 ## Cheat Mode
-The cheat mode modifies the game in three ways:
-* The player is now Dr. Schaub.
+The cheat mode modifies the game in two ways:
 * The player cannot be defeated by Psi Zeta members.
 * The answers to the riddles are revealed underneath the riddle.
 
