@@ -4,7 +4,7 @@
 |Alpha | **16 hours** |
 |Beta| **12 hours** |
 |Release Candidate| **17 hours**|
-|Final Release| |
+|Final Release| **1 hour** |
 
 | Date | Accomplished | Time|
 |---|---|---|
@@ -44,3 +44,7 @@
 | | | 8:50-10:29 |
 | | | 11:00-12:12 |
 |4/22/19| Finished Sounds/ Item Place | 2:00-3:50/ 7:45-9:35 |
+||**Finished Release Candidate** | |
+|4/23/19 | Fixed a couple issues with Items | 2:14-2:20 |
+|4/24/19 | Fixed Timer Issue/ Commented Code | 2:35-3:30 |
+|| **Finished Final Release** ||
