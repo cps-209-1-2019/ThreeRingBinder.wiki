@@ -16,4 +16,6 @@
 | 4/17/19 | IsNotWall | 1 hr |
 | 4/19/19 | Debugging | 1 hr |
 | 4/22/19 | AI Smothing | 2 hr |
-| | Total Time | 24 hr, 15 min |
+| 4/23/19 | Debugging | 2 hr |
+| 4/24/19 | Debugging | 2 hr |
+| | Total Time | 28 hr, 15 min |
