@@ -97,14 +97,15 @@ Variables:
 
 Methods:
  * Move: will be over-written
- * Attack: will apply the damage to health and go through the animation
+ * IsNotWall - Checks if the position MovableCharacter is moving into is occupied.
 
 ## AI
 Inherits from the MovableCharacter class and will have the AI logic        
 Methods:      
  * Patrol: The logic for when the AI is not around the Player
  * Chase: The logic for when the AI is around the Player
- * Move: Will decide whether the AI is chasing or patrolling
+ * ChangeYFrames - Updates image of AI moving vertically
+ * ChangeXFrames - Updates image of AI moving horizontally
  * Serialize: Turns an object into a string
  * Deserialize: Takes a string and turns it into an object of type T
 
@@ -112,13 +113,30 @@ Methods:
 The class for the player character        
 Variables:       
  * Name: The player's name
+ * Direction: Tracks Marcus's current direction
  * Inventory: A list of the items in his inventory
 
 Methods:
+ * ChangeYFrames - Updates image of Marcus moving vertically
+ * Change XFrames - Updates image of Marcus moving horizontally
  * Enteract: Will decide whether the character picks up an item or uses one based on his position on the map
+ * PickUp - Sets the Found property of the Item to true
  * Move: The logic for the direction and speed of the character
  * Serialize: Turns an object into a string
  * Deserialize: Takes a string and turns it into an object of type T
+
+##Airplane
+ Contains Logic for Marcus's deadly paper airplane
+
+Properties:
+ * Damage - holds the amount of damage Marcus can do with his Airplane
+ * Stage - Holds how far the Airplane has been thrown
+ * Destroy - Determines whether Airplane should be destroyed
+ * Direction - Holds the direction Marcus throws the Airplane
+
+Methods:
+ * Update - Updates the Airplane Position as it is throw.
+ * Hit - Decreases AI Health when it is hit.
 
 ## ISerialize<T>
 Used for loading and saving the state of objects in text documents          
