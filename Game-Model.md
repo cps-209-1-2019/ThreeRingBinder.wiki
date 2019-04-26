@@ -37,9 +37,17 @@ Methods:
 
 ## WorldObject
 The abstact class for everything in the world.            
-Variables:
+Properties:
+ * Width: Contains the Width of a WorldObject
+ * Length: Contains the Length of a WorldObject
+ * X: Holds the horizontal position of a WorldObject with respect to the Canvas origin
+ * Y: Holds the vertical position of a WorldObject with respect the Canvas origin
  * Position: the position of something on the map
  * PictureName: the name for the picture that the object is
+
+Methods:
+ * Pos - sets the position with x and y coords.
+ * SetProperty - Notifies the GUI that Model has Updated
 
 ## Building
 This is the class for building where the player will be moving in. For each level that player accomplishes, he is placed in a new Building.
