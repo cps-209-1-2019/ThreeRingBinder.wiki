@@ -1,4 +1,4 @@
-|Stage|Total|
+|Stage|Total: 59 Hours|
 |---|---|
 |Design | **13 hours** |
 |Alpha | **16 hours** |
