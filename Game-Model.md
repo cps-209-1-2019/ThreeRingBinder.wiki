@@ -40,18 +40,15 @@ Methods:
 This class defines a boundaries within the Building. It is the parent class of the Block class.
 
 Properties:
- * Length - The number of blocks the wall has
+ * Length - The length of the wall in the vertical direction
+ * Width - The width of the wall in the horizontal direction
  * Position - Takes two arguments an x and y coordinate respectively
- * Orientation - Provides the direction of the wall, 1 = Horizontal, 2 = Vertical 
 
 Methods:
- * Build - Creates the Number of Blocks in the wall
+ * BuildWalls - Creates the number of Blocks in the wall
 
 ## Block
-Inherits the wall class and allows the wall to detect that player is near.
-
-Methods:
- * Detect() - Detects whether the player is close or not
+Entity of Wall that allows the visualization of the wall.
 
 ## Items
 This is the parent class for all the items in the game.   
@@ -60,21 +57,11 @@ Instance Properties:
  * Image - A string image name for the Items object
  * Found - A Boolean that is set to true once the player has added the item to his inventory
 
-Methods:
- * Show() - Returns the Image string for the GUI to display
-
 ## InventoryItem
 This defines the Items that the player can add to his inventory.   
  Methods:
  * PickUp() - Sets the Found property of the Item to true
  * Use() - Enables player to perform an action with the object
- 
-## DecoyItem
-These are the Items the Player cannot add to his Inventory. If he tries to pick them up he loses composure.
-Properties:
- * Strength - the amount of composure the object can take from the player
-Methods: 
- * DecrHealth() - Decreases the health of the player by its strength.
 
 ## Binder
 This is the Binder ring objects. The player must collect three of these to win the game.
