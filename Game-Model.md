@@ -4,18 +4,37 @@
 The Game class keeps track of everything needed for the game.
 
 Properties:
+ * Marcus - Holds the instance of the Player
  * CurrScore - Keeps track of the current score as player plays
  * HighScore - Keeps track of the High Score so far
  * Composure - Keeps track of the health of the Player
  * Time - Keeps track of the amount of time remaining
  * NumItems - Keeps track of the number of items in players inventory
- * StartPoint - Keeps track of where the player starts and will be used to calculate where everything is positioned on the map
  * IsCheatOn - Determines whether or not the cheat mode should be on
  * Difficulty - Holds difficulty level
+ * CurBuilding - Holds the reference to the current Building instance
+ * LevelNum - Holds the current level number
+ * TotalScore - Holds the score total for all the Levels
+ * CurrLevel - Holds the display for the current level.
+ * isPaused - Determines if game is paused or not
+ * TimeLeft - Holds the time left to display on Screen
+ * 
+
+Static Variable:
+  * Environ - Holds current game objects, such as Walls, Items, and AI
 
 Methods:
+ * DecrTime - Decreases time by 1 second every second, updating both Time and TimeLeft properties
+ * Play - Plays the sound from the source passed in its parameters
+ * NLevel - Creates a new level based on the number in params
+ * MakeItems - Instantiate InventoryItems, adding them to their respective Levels
+ * CalculateScores - Caculates the score of the player.
+ * MakeAIPerLevel - Adds PsiZetas to the Levels.
+ * MakeAI - Instantiates the AI, adding them to the Environment.
+ * SetProperty - Notify the GUI of update in Model
  * Load - Loads all data from a file to the properties.
  * Save - Saves all data from the properties into a file 
+
 ## WorldObject
 The abstact class for everything in the world.            
 Variables:
@@ -26,23 +45,26 @@ Variables:
 This is the class for building where the player will be moving in. For each level that player accomplishes, he is placed in a new Building.
 
 Properties:
- * Width - the Width of the Building; it increases as the levels progress
- * Length - the Length of the Building; it also increases as the level progress  
-They define the Boundaries of the Building.
- * Collection - A dictionary of the all the items available in the building. The name of the item is the key and the Item object itself is the value.
+ * Name - Holds the Name for the Building Instance
+ * WallsCol - Holds a collection of Walls in the Building 
+
+Static Variables:
+ * LibPlans - Holds the Walls data, namely 'x', 'y', 'length', 'width', for Macey's Library.
+ * FAPlans - Holds the Walls data for the Finest Artists in a similar format as the LibPlans
+ * Maze - Holds the Walls data for the Menacing Maze.
 
 Methods:
- * AddItem(Items item) - Adds the Item object in its params to the Collection
- * RmvItem(Items item) - Removes an item object from the Collection of items in the Building
- * Move(int[] Pos) - Moves the map with respect to the player position
+ *BuildWalls() - Creates Walls from the Walls data passed in its parameters, and adds them to the Wall collection.
+ * BuildsFa() - Builds the Finest Artist Building.
+ * BuildPerim() - Builds the perimeter of each Building
 
 ## Walls
 This class defines a boundaries within the Building. It is the parent class of the Block class.
 
 Properties:
+ * Blocks - Holds a collection of Blocks for each Wall instance
  * Length - The length of the wall in the vertical direction
- * Width - The width of the wall in the horizontal direction
- * Position - Takes two arguments an x and y coordinate respectively
+ * Width - The width of the wall in the horizontal direction respectively
 
 Methods:
  * BuildWalls - Creates the number of Blocks in the wall
